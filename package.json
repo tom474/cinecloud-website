@@ -1,0 +1,33 @@
+{
+  "name": "cosc2822-group-project",
+  "version": "1.0.0",
+  "description": "Group Project for Cloud Developing",
+  "main": "index.js",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "database"
+  ],
+  "dependencies": {
+    "bun-types": "^1.3.5",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.3",
+    "undici-types": "^7.16.0"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "format": "concurrently \"cd frontend && bun format\" \"cd database && bun format\" \"cd backend && bun format\"",
+    "format:check": "concurrently \"cd frontend && bun format:check\" \"cd database && bun format:check\" \"cd backend && bun format:check\"",
+    "lint": "concurrently \"cd frontend && bun lint\" \"cd database && bun lint\" \"cd backend && bun lint\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VNOsST/cosc2822-group-project.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/VNOsST/cosc2822-group-project/issues"
+  },
+  "homepage": "https://github.com/VNOsST/cosc2822-group-project#readme"
+}
